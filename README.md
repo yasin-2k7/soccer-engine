@@ -29,6 +29,8 @@ is my own implementation.*
 - Defensive positioning — defenders hold a line between the ball and
   their own goal
 
+
+## Demo
 ![Demo](test/fop.gif)
 
 ## Tech stack
