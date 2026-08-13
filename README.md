@@ -29,7 +29,7 @@ is my own implementation.*
 - Defensive positioning — defenders hold a line between the ball and
   their own goal
 
-![Demo](assets/demo.gif)
+![Demo](test/fop.gif)
 
 ## Tech stack
 
